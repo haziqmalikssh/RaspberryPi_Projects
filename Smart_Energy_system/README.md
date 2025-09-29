@@ -8,6 +8,14 @@ This project lets a Raspberry Pi control USB power intelligently using Python an
 - Raspberry Pi 3B / 3B+ / 4B
 - Phone or USB-powered device
 
+## Demo
+
+Watch the Smart USB Charger in action:
+
+[![Smart USB Charger Demo](https://img.youtube.com/vi/aEwXPacLjM0/0.jpg)](https://youtu.be/aEwXPacLjM0)
+
+*Click the image above to watch the video demonstration*
+
 ### Software / Libraries
 - Raspberry Pi OS (Lite or Desktop)
 - Python 3
